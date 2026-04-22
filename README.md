@@ -1,2 +1,7 @@
-# demo-m-m-odontologia-integral
-Demo web para M&amp;M Odontología Integral — diseñada por eterlab.
+# M&M Odontología Integral
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
